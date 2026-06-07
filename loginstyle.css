@@ -1,0 +1,71 @@
+body {
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-form {
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    text-align: center; /* Center text content */
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left; /* Reset text alignment for labels */
+}
+
+label {
+    font-weight: bold;
+    display: block; /* Display labels as block elements */
+    margin-bottom: 5px; /* Add spacing between labels and inputs */
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.button-container {
+    text-align: center;
+}
+
+.login-button,
+.reset-button {
+    padding: 10px 20px;
+    margin-right: 10px;
+    background-color: #ff9900;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.home-button{
+    background-color: #ccc;
+    margin-top: 1em;
+}
+.reset-button {
+    background-color: #ccc;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 80%; /* Adjust the width as needed */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
