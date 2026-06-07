@@ -1,4 +1,4 @@
-# 🖊️ Stationery Haven
+# Stationery Haven
 
 A Flask-based web application for a stationery store with user authentication and product browsing.
 
